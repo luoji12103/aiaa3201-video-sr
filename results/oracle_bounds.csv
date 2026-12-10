@@ -1,0 +1,9 @@
+dataset,kind,base,n_frames,psnr_y,f_psnr_y,gain_over_f_db,g_selected_fraction,scope
+REDS4-BI4,FG,BasicVSR++,400,33.81538801842589,33.77462997935083,0.04075803907506843,0.011471874999999956,"8x8 oracle diagnostic full valid blocks, no metric crop4"
+REDS4-BI4,FG,IART,400,34.31930655165295,34.29679795233963,0.022508599313322532,0.00799322916666662,"8x8 oracle diagnostic full valid blocks, no metric crop4"
+REDS4-BI4,F_low_G_high,BasicVSR++,400,33.82455391430334,33.77462997935083,0.049923934952513974,0.025968402777777736,"8x8 oracle diagnostic full valid blocks, no metric crop4"
+REDS4-BI4,F_low_G_high,IART,400,34.325305929708335,34.29679795233963,0.028507977368697642,0.02084305555555551,"8x8 oracle diagnostic full valid blocks, no metric crop4"
+Vimeo-mini-test-BI4,FG,BasicVSR++,2835,34.30662552504851,34.111272632614714,0.1953528924337961,0.04618705120937258,"8x8 oracle diagnostic full valid blocks, no metric crop4"
+Vimeo-mini-test-BI4,FG,IART,2835,34.74728848479715,34.59786891900847,0.1494195657886795,0.03538418839758121,"8x8 oracle diagnostic full valid blocks, no metric crop4"
+Vimeo-mini-test-BI4,F_low_G_high,BasicVSR++,2835,34.35374002489971,34.111272632614714,0.24246739228499573,0.07336624464600651,"8x8 oracle diagnostic full valid blocks, no metric crop4"
+Vimeo-mini-test-BI4,F_low_G_high,IART,2835,34.78657100043716,34.59786891900847,0.1887020814286964,0.059062027588813244,"8x8 oracle diagnostic full valid blocks, no metric crop4"

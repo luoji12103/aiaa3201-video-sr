@@ -1,0 +1,9 @@
+{
+  "arm": "a2",
+  "base": "F",
+  "steps": 45000,
+  "lambda_": 0.5,
+  "mu": 0,
+  "seed": 42,
+  "parameters": 231474
+}

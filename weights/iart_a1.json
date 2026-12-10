@@ -1,0 +1,9 @@
+{
+  "arm": "a1",
+  "base": "IART",
+  "steps": 45000,
+  "lambda_": 0.5,
+  "mu": 0,
+  "seed": 42,
+  "parameters": 231474
+}

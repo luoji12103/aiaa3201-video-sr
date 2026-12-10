@@ -1,0 +1,752 @@
+{
+ "state": "frozen",
+ "fold": "independent-reds-val",
+ "design": "independent REDS val calibration",
+ "calibration_design": "independent",
+ "fidelity_method": "basicvsrpp-reds",
+ "generated_method": "vosr2-fixed-s0",
+ "calibration_sets": [
+  {
+   "dataset": "REDS-calibration-BI4",
+   "seqs": [
+    "003",
+    "008",
+    "017",
+    "026"
+   ]
+  },
+  {
+   "dataset": "REDS-calibration-RD4",
+   "seqs": [
+    "003",
+    "008",
+    "017",
+    "026"
+   ]
+  }
+ ],
+ "application_sets": [
+  {
+   "dataset": "REDS4-BI4",
+   "seqs": [
+    "000",
+    "011",
+    "015",
+    "020"
+   ]
+  },
+  {
+   "dataset": "REDS4-RD4",
+   "seqs": [
+    "000",
+    "011",
+    "015",
+    "020"
+   ]
+  },
+  {
+   "dataset": "Vid4-BI4",
+   "seqs": [
+    "calendar",
+    "city",
+    "foliage",
+    "walk"
+   ]
+  },
+  {
+   "dataset": "REDS-val-BI4",
+   "seqs": [
+    "000",
+    "010",
+    "020",
+    "029"
+   ]
+  }
+ ],
+ "quantile_grid": [
+  0.5,
+  0.75,
+  0.9,
+  0.95
+ ],
+ "generator_grid": [
+  "G",
+  "Gbar"
+ ],
+ "quantile_interpolation": "linear",
+ "tau_pooling": "all valid calibration pixels per map, both tracks; no GT/no pixel subsampling",
+ "objective": "min equal-weight track/sequence mean LPIPS subject to mean WE / mean WE_GT <=1.2",
+ "tie_order": [
+  "smaller quantile",
+  "G before Gbar"
+ ],
+ "h1_h2_h3": "historical G; corresponding map tau from selected H* quantile, no extra tuning",
+ "hstar": "max normalized shift/pert/tmp, coherence, spatial sigma2, temporal .5/.5 F-flow",
+ "quantization": "Gbar float32 mean_rgb; final clip[0,255] and round half up",
+ "taus_by_quantile": {
+  "0.5": {
+   "shift": 0.010719658806920052,
+   "pert": 0.003277735086157918,
+   "tmp": 0.0184023380279541
+  },
+  "0.75": {
+   "shift": 0.01978299953043461,
+   "pert": 0.006864247377961874,
+   "tmp": 0.0326228141784668
+  },
+  "0.9": {
+   "shift": 0.0325918085873127,
+   "pert": 0.015643641352653503,
+   "tmp": 0.05310151353478432
+  },
+  "0.95": {
+   "shift": 0.04264628514647484,
+   "pert": 0.022415151819586754,
+   "tmp": 0.06899034231901169
+  }
+ },
+ "calibration_pixel_counts": {
+  "shift": {
+   "n_pixels": 737280000,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": 92160000,
+    "REDS-calibration-BI4/008": 92160000,
+    "REDS-calibration-BI4/017": 92160000,
+    "REDS-calibration-BI4/026": 92160000,
+    "REDS-calibration-RD4/003": 92160000,
+    "REDS-calibration-RD4/008": 92160000,
+    "REDS-calibration-RD4/017": 92160000,
+    "REDS-calibration-RD4/026": 92160000
+   }
+  },
+  "pert": {
+   "n_pixels": 737280000,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": 92160000,
+    "REDS-calibration-BI4/008": 92160000,
+    "REDS-calibration-BI4/017": 92160000,
+    "REDS-calibration-BI4/026": 92160000,
+    "REDS-calibration-RD4/003": 92160000,
+    "REDS-calibration-RD4/008": 92160000,
+    "REDS-calibration-RD4/017": 92160000,
+    "REDS-calibration-RD4/026": 92160000
+   }
+  },
+  "tmp": {
+   "n_pixels": 671519062,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": 84981186,
+    "REDS-calibration-BI4/008": 86228053,
+    "REDS-calibration-BI4/017": 86819141,
+    "REDS-calibration-BI4/026": 87587483,
+    "REDS-calibration-RD4/003": 80682776,
+    "REDS-calibration-RD4/008": 82993338,
+    "REDS-calibration-RD4/017": 82097689,
+    "REDS-calibration-RD4/026": 80129396
+   }
+  }
+ },
+ "selected": {
+  "quantile": 0.95,
+  "generated_branch": "G",
+  "taus": {
+   "shift": 0.04264628514647484,
+   "pert": 0.022415151819586754,
+   "tmp": 0.06899034231901169
+  },
+  "mean_lpips": 0.31332124780397863,
+  "mean_we": 0.0010195381149248595,
+  "mean_we_gt_floor": 0.0011284242384036135,
+  "we_over_gt": 0.9035060398624584
+ },
+ "candidates": [
+  {
+   "quantile": 0.5,
+   "generated_branch": "G",
+   "taus": {
+    "shift": 0.010719658806920052,
+    "pert": 0.003277735086157918,
+    "tmp": 0.0184023380279541
+   },
+   "valid_taus": true,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": {
+     "n_frames": 100,
+     "lpips": 0.06855773754417896,
+     "we": 0.0010933153598473872,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-BI4/008": {
+     "n_frames": 100,
+     "lpips": 0.11953119121491909,
+     "we": 0.000574385477603048,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-BI4/017": {
+     "n_frames": 100,
+     "lpips": 0.22938143104314804,
+     "we": 0.0011657182880940972,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-BI4/026": {
+     "n_frames": 100,
+     "lpips": 0.14924097046256066,
+     "we": 0.00016361730642688746,
+     "we_gt_floor": 0.00029484435135441523
+    },
+    "REDS-calibration-RD4/003": {
+     "n_frames": 100,
+     "lpips": 0.38235326170921324,
+     "we": 0.0019999710707276,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-RD4/008": {
+     "n_frames": 100,
+     "lpips": 0.6154607123136521,
+     "we": 0.0013253821403663541,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-RD4/017": {
+     "n_frames": 100,
+     "lpips": 0.574188203215599,
+     "we": 0.001344097372911308,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-RD4/026": {
+     "n_frames": 100,
+     "lpips": 0.4903552260994911,
+     "we": 0.0006777466164032642,
+     "we_gt_floor": 0.00029484435135441523
+    }
+   },
+   "invalid_reason": null,
+   "mean_lpips": 0.3286335917003453,
+   "mean_we": 0.0010430292040474933,
+   "mean_we_gt_floor": 0.0011284242384036135,
+   "we_over_gt": 0.9243236440251151,
+   "feasible": true
+  },
+  {
+   "quantile": 0.5,
+   "generated_branch": "Gbar",
+   "taus": {
+    "shift": 0.010719658806920052,
+    "pert": 0.003277735086157918,
+    "tmp": 0.0184023380279541
+   },
+   "valid_taus": true,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": {
+     "n_frames": 100,
+     "lpips": 0.06856748409569263,
+     "we": 0.0010933261633118744,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-BI4/008": {
+     "n_frames": 100,
+     "lpips": 0.1195268951356411,
+     "we": 0.0005743997182153116,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-BI4/017": {
+     "n_frames": 100,
+     "lpips": 0.22938508048653602,
+     "we": 0.0011657086922825678,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-BI4/026": {
+     "n_frames": 100,
+     "lpips": 0.14923799805343152,
+     "we": 0.00016361847518379675,
+     "we_gt_floor": 0.00029484435135441523
+    },
+    "REDS-calibration-RD4/003": {
+     "n_frames": 100,
+     "lpips": 0.38277773559093475,
+     "we": 0.0020004905833206203,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-RD4/008": {
+     "n_frames": 100,
+     "lpips": 0.6156103193759919,
+     "we": 0.0013256316411989631,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-RD4/017": {
+     "n_frames": 100,
+     "lpips": 0.5743413358926773,
+     "we": 0.0013440943242056516,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-RD4/026": {
+     "n_frames": 100,
+     "lpips": 0.49053288012742996,
+     "we": 0.0006778701236421985,
+     "we_gt_floor": 0.00029484435135441523
+    }
+   },
+   "invalid_reason": null,
+   "mean_lpips": 0.3287474660947919,
+   "mean_we": 0.001043142465170123,
+   "mean_we_gt_floor": 0.0011284242384036135,
+   "we_over_gt": 0.924424015072435,
+   "feasible": true
+  },
+  {
+   "quantile": 0.75,
+   "generated_branch": "G",
+   "taus": {
+    "shift": 0.01978299953043461,
+    "pert": 0.006864247377961874,
+    "tmp": 0.0326228141784668
+   },
+   "valid_taus": true,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": {
+     "n_frames": 100,
+     "lpips": 0.06869947895407677,
+     "we": 0.0010924942461743078,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-BI4/008": {
+     "n_frames": 100,
+     "lpips": 0.11947834298014641,
+     "we": 0.0005742970905350891,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-BI4/017": {
+     "n_frames": 100,
+     "lpips": 0.2304962657392025,
+     "we": 0.0011661671100528146,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-BI4/026": {
+     "n_frames": 100,
+     "lpips": 0.14790161818265915,
+     "we": 0.00016430917163428506,
+     "we_gt_floor": 0.00029484435135441523
+    },
+    "REDS-calibration-RD4/003": {
+     "n_frames": 100,
+     "lpips": 0.3728469720482826,
+     "we": 0.0019540939331697013,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-RD4/008": {
+     "n_frames": 100,
+     "lpips": 0.610208946466446,
+     "we": 0.0012860125678417827,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-RD4/017": {
+     "n_frames": 100,
+     "lpips": 0.5713287472724915,
+     "we": 0.001342146248477974,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-RD4/026": {
+     "n_frames": 100,
+     "lpips": 0.4850987476110458,
+     "we": 0.0006686553033973085,
+     "we_gt_floor": 0.00029484435135441523
+    }
+   },
+   "invalid_reason": null,
+   "mean_lpips": 0.3257573899067938,
+   "mean_we": 0.001031021958910408,
+   "mean_we_gt_floor": 0.0011284242384036135,
+   "we_over_gt": 0.9136829251106826,
+   "feasible": true
+  },
+  {
+   "quantile": 0.75,
+   "generated_branch": "Gbar",
+   "taus": {
+    "shift": 0.01978299953043461,
+    "pert": 0.006864247377961874,
+    "tmp": 0.0326228141784668
+   },
+   "valid_taus": true,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": {
+     "n_frames": 100,
+     "lpips": 0.06903072983026505,
+     "we": 0.0010922998406072972,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-BI4/008": {
+     "n_frames": 100,
+     "lpips": 0.12102664574980736,
+     "we": 0.0005734348835289604,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-BI4/017": {
+     "n_frames": 100,
+     "lpips": 0.23132836401462556,
+     "we": 0.0011650124391884961,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-BI4/026": {
+     "n_frames": 100,
+     "lpips": 0.14909085653722287,
+     "we": 0.00016373115556938498,
+     "we_gt_floor": 0.00029484435135441523
+    },
+    "REDS-calibration-RD4/003": {
+     "n_frames": 100,
+     "lpips": 0.3743258154392242,
+     "we": 0.001953964465689828,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-RD4/008": {
+     "n_frames": 100,
+     "lpips": 0.6117641627788544,
+     "we": 0.0012859617734954502,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-RD4/017": {
+     "n_frames": 100,
+     "lpips": 0.574282209277153,
+     "we": 0.0013417368190893756,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-RD4/026": {
+     "n_frames": 100,
+     "lpips": 0.4870387342572212,
+     "we": 0.000668540623162301,
+     "we_gt_floor": 0.00029484435135441523
+    }
+   },
+   "invalid_reason": null,
+   "mean_lpips": 0.3272359397355467,
+   "mean_we": 0.0010305852500413866,
+   "mean_we_gt_floor": 0.0011284242384036135,
+   "we_over_gt": 0.9132959174107779,
+   "feasible": true
+  },
+  {
+   "quantile": 0.9,
+   "generated_branch": "G",
+   "taus": {
+    "shift": 0.0325918085873127,
+    "pert": 0.015643641352653503,
+    "tmp": 0.05310151353478432
+   },
+   "valid_taus": true,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": {
+     "n_frames": 100,
+     "lpips": 0.06838307000696658,
+     "we": 0.0010916175767091943,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-BI4/008": {
+     "n_frames": 100,
+     "lpips": 0.11794617414474487,
+     "we": 0.0005764870045367849,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-BI4/017": {
+     "n_frames": 100,
+     "lpips": 0.23112464278936387,
+     "we": 0.0011693646957277517,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-BI4/026": {
+     "n_frames": 100,
+     "lpips": 0.13834261149168015,
+     "we": 0.0001716339427422728,
+     "we_gt_floor": 0.00029484435135441523
+    },
+    "REDS-calibration-RD4/003": {
+     "n_frames": 100,
+     "lpips": 0.36351542234420775,
+     "we": 0.0019180903359684708,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-RD4/008": {
+     "n_frames": 100,
+     "lpips": 0.597796552181244,
+     "we": 0.0012481348958107582,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-RD4/017": {
+     "n_frames": 100,
+     "lpips": 0.563896005153656,
+     "we": 0.001338048595242625,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-RD4/026": {
+     "n_frames": 100,
+     "lpips": 0.46986279100179673,
+     "we": 0.0006606419928949503,
+     "we_gt_floor": 0.00029484435135441523
+    }
+   },
+   "invalid_reason": null,
+   "mean_lpips": 0.3188584086392075,
+   "mean_we": 0.0010217523799541009,
+   "mean_we_gt_floor": 0.0011284242384036135,
+   "we_over_gt": 0.9054683027719949,
+   "feasible": true
+  },
+  {
+   "quantile": 0.9,
+   "generated_branch": "Gbar",
+   "taus": {
+    "shift": 0.0325918085873127,
+    "pert": 0.015643641352653503,
+    "tmp": 0.05310151353478432
+   },
+   "valid_taus": true,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": {
+     "n_frames": 100,
+     "lpips": 0.06968783378601075,
+     "we": 0.001090215992553637,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-BI4/008": {
+     "n_frames": 100,
+     "lpips": 0.12412187710404396,
+     "we": 0.0005705242625225651,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-BI4/017": {
+     "n_frames": 100,
+     "lpips": 0.23589516520500184,
+     "we": 0.0011616328055377842,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-BI4/026": {
+     "n_frames": 100,
+     "lpips": 0.146578706279397,
+     "we": 0.00016601711429981548,
+     "we_gt_floor": 0.00029484435135441523
+    },
+    "REDS-calibration-RD4/003": {
+     "n_frames": 100,
+     "lpips": 0.3668326765298843,
+     "we": 0.0019155475530111274,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-RD4/008": {
+     "n_frames": 100,
+     "lpips": 0.6046657145023346,
+     "we": 0.0012431480677277359,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-RD4/017": {
+     "n_frames": 100,
+     "lpips": 0.5725992113351822,
+     "we": 0.0013355171309029695,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-RD4/026": {
+     "n_frames": 100,
+     "lpips": 0.48097011864185335,
+     "we": 0.0006567505285536098,
+     "we_gt_floor": 0.00029484435135441523
+    }
+   },
+   "invalid_reason": null,
+   "mean_lpips": 0.3251689129229635,
+   "mean_we": 0.0010174191818886555,
+   "mean_we_gt_floor": 0.0011284242384036135,
+   "we_over_gt": 0.9016282593574937,
+   "feasible": true
+  },
+  {
+   "quantile": 0.95,
+   "generated_branch": "G",
+   "taus": {
+    "shift": 0.04264628514647484,
+    "pert": 0.022415151819586754,
+    "tmp": 0.06899034231901169
+   },
+   "valid_taus": true,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": {
+     "n_frames": 100,
+     "lpips": 0.06817389246076345,
+     "we": 0.0010914640673208794,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-BI4/008": {
+     "n_frames": 100,
+     "lpips": 0.11766598001122475,
+     "we": 0.0005794411983853874,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-BI4/017": {
+     "n_frames": 100,
+     "lpips": 0.23056601524353026,
+     "we": 0.0011718255191263847,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-BI4/026": {
+     "n_frames": 100,
+     "lpips": 0.13217615738511085,
+     "we": 0.00017894490734749176,
+     "we_gt_floor": 0.00029484435135441523
+    },
+    "REDS-calibration-RD4/003": {
+     "n_frames": 100,
+     "lpips": 0.3585397055745125,
+     "we": 0.0019034249864664596,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-RD4/008": {
+     "n_frames": 100,
+     "lpips": 0.5865939855575562,
+     "we": 0.0012352811622402115,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-RD4/017": {
+     "n_frames": 100,
+     "lpips": 0.5571602761745453,
+     "we": 0.0013358202922333603,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-RD4/026": {
+     "n_frames": 100,
+     "lpips": 0.4556939700245857,
+     "we": 0.0006601027862787018,
+     "we_gt_floor": 0.00029484435135441523
+    }
+   },
+   "invalid_reason": null,
+   "mean_lpips": 0.31332124780397863,
+   "mean_we": 0.0010195381149248595,
+   "mean_we_gt_floor": 0.0011284242384036135,
+   "we_over_gt": 0.9035060398624584,
+   "feasible": true
+  },
+  {
+   "quantile": 0.95,
+   "generated_branch": "Gbar",
+   "taus": {
+    "shift": 0.04264628514647484,
+    "pert": 0.022415151819586754,
+    "tmp": 0.06899034231901169
+   },
+   "valid_taus": true,
+   "per_sequence": {
+    "REDS-calibration-BI4/003": {
+     "n_frames": 100,
+     "lpips": 0.0700109227374196,
+     "we": 0.0010888586159017765,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-BI4/008": {
+     "n_frames": 100,
+     "lpips": 0.12595894008874894,
+     "we": 0.0005687838167244008,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-BI4/017": {
+     "n_frames": 100,
+     "lpips": 0.23822474882006645,
+     "we": 0.0011575543966989268,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-BI4/026": {
+     "n_frames": 100,
+     "lpips": 0.14506690204143524,
+     "we": 0.0001683815232121377,
+     "we_gt_floor": 0.00029484435135441523
+    },
+    "REDS-calibration-RD4/003": {
+     "n_frames": 100,
+     "lpips": 0.36312708288431167,
+     "we": 0.001898639723226022,
+     "we_gt_floor": 0.001273885832348123
+    },
+    "REDS-calibration-RD4/008": {
+     "n_frames": 100,
+     "lpips": 0.5985536813735962,
+     "we": 0.0012246624176993008,
+     "we_gt_floor": 0.0008521919777098811
+    },
+    "REDS-calibration-RD4/017": {
+     "n_frames": 100,
+     "lpips": 0.570579365491867,
+     "we": 0.0013303488700317414,
+     "we_gt_floor": 0.0020927747922020352
+    },
+    "REDS-calibration-RD4/026": {
+     "n_frames": 100,
+     "lpips": 0.4753173837065697,
+     "we": 0.0006509084195973717,
+     "we_gt_floor": 0.00029484435135441523
+    }
+   },
+   "invalid_reason": null,
+   "mean_lpips": 0.3233548783930018,
+   "mean_we": 0.0010110172228864596,
+   "mean_we_gt_floor": 0.0011284242384036135,
+   "we_over_gt": 0.8959548975275026,
+   "feasible": true
+  }
+ ],
+ "gt_provenance": [
+  {
+   "dataset": "REDS-calibration-BI4",
+   "seq": "003",
+   "gt": "research/vsr-course-temporal/store/data/REDS-val-BI4/val_sharp/003",
+   "gt_flow_cache": "research/vsr-course-temporal/store/cache/flows/REDS-val-calibration/003.npz",
+   "n_frames": 100
+  },
+  {
+   "dataset": "REDS-calibration-BI4",
+   "seq": "008",
+   "gt": "research/vsr-course-temporal/store/data/REDS-val-BI4/val_sharp/008",
+   "gt_flow_cache": "research/vsr-course-temporal/store/cache/flows/REDS-val-calibration/008.npz",
+   "n_frames": 100
+  },
+  {
+   "dataset": "REDS-calibration-BI4",
+   "seq": "017",
+   "gt": "research/vsr-course-temporal/store/data/REDS-val-BI4/val_sharp/017",
+   "gt_flow_cache": "research/vsr-course-temporal/store/cache/flows/REDS-val-calibration/017.npz",
+   "n_frames": 100
+  },
+  {
+   "dataset": "REDS-calibration-BI4",
+   "seq": "026",
+   "gt": "research/vsr-course-temporal/store/data/REDS-val-BI4/val_sharp/026",
+   "gt_flow_cache": "research/vsr-course-temporal/store/cache/flows/REDS-val-calibration/026.npz",
+   "n_frames": 100
+  },
+  {
+   "dataset": "REDS-calibration-RD4",
+   "seq": "003",
+   "gt": "research/vsr-course-temporal/store/data/REDS-val-BI4/val_sharp/003",
+   "gt_flow_cache": "research/vsr-course-temporal/store/cache/flows/REDS-val-calibration/003.npz",
+   "n_frames": 100
+  },
+  {
+   "dataset": "REDS-calibration-RD4",
+   "seq": "008",
+   "gt": "research/vsr-course-temporal/store/data/REDS-val-BI4/val_sharp/008",
+   "gt_flow_cache": "research/vsr-course-temporal/store/cache/flows/REDS-val-calibration/008.npz",
+   "n_frames": 100
+  },
+  {
+   "dataset": "REDS-calibration-RD4",
+   "seq": "017",
+   "gt": "research/vsr-course-temporal/store/data/REDS-val-BI4/val_sharp/017",
+   "gt_flow_cache": "research/vsr-course-temporal/store/cache/flows/REDS-val-calibration/017.npz",
+   "n_frames": 100
+  },
+  {
+   "dataset": "REDS-calibration-RD4",
+   "seq": "026",
+   "gt": "research/vsr-course-temporal/store/data/REDS-val-BI4/val_sharp/026",
+   "gt_flow_cache": "research/vsr-course-temporal/store/cache/flows/REDS-val-calibration/026.npz",
+   "n_frames": 100
+  }
+ ],
+ "frozen_at_utc": "2026-10-15T19:43:04Z",
+ "no_feasible_policy": "report; do not relax constraint or generate dependent test fusion"
+}

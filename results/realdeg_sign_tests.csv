@@ -1,0 +1,217 @@
+dataset,reference,comparison,metric,p2b_wins,p2b_losses,ties,n_paired,n_expected,sign_test_p_two_sided,status,overlap_note
+MVSR4x,P2b,Bicubic,psnr_y,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,Bicubic,ssim_y,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,Bicubic,lpips,10,0,0,10,10,0.001953125,complete,
+MVSR4x,P2b,Bicubic,lpips_vgg,2,8,0,10,10,0.109375,complete,
+MVSR4x,P2b,Bicubic,dists,7,3,0,10,10,0.34375,complete,
+MVSR4x,P2b,Bicubic,tlpips,6,4,0,10,10,0.75390625,complete,
+MVSR4x,P2b,Bicubic,musiq,8,2,0,10,10,0.109375,complete,
+MVSR4x,P2b,Bicubic,clipiqa,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,Bicubic,dover,10,0,0,10,10,0.001953125,complete,
+MVSR4x,P2b,IART,psnr_y,2,8,0,10,10,0.109375,complete,
+MVSR4x,P2b,IART,ssim_y,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,IART,lpips,10,0,0,10,10,0.001953125,complete,
+MVSR4x,P2b,IART,lpips_vgg,2,8,0,10,10,0.109375,complete,
+MVSR4x,P2b,IART,dists,6,4,0,10,10,0.75390625,complete,
+MVSR4x,P2b,IART,tlpips,5,5,0,10,10,1.0,complete,
+MVSR4x,P2b,IART,musiq,6,4,0,10,10,0.75390625,complete,
+MVSR4x,P2b,IART,clipiqa,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,IART,dover,8,2,0,10,10,0.109375,complete,
+MVSR4x,P2b,P1,psnr_y,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,P1,ssim_y,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,P1,lpips,10,0,0,10,10,0.001953125,complete,
+MVSR4x,P2b,P1,lpips_vgg,1,9,0,10,10,0.021484375,complete,
+MVSR4x,P2b,P1,dists,2,8,0,10,10,0.109375,complete,
+MVSR4x,P2b,P1,tlpips,5,5,0,10,10,1.0,complete,
+MVSR4x,P2b,P1,musiq,8,2,0,10,10,0.109375,complete,
+MVSR4x,P2b,P1,clipiqa,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,P1,dover,8,2,0,10,10,0.109375,complete,
+MVSR4x,P2b,SeedVR2,psnr_y,7,3,0,10,10,0.34375,complete,
+MVSR4x,P2b,SeedVR2,ssim_y,6,4,0,10,10,0.75390625,complete,
+MVSR4x,P2b,SeedVR2,lpips,1,9,0,10,10,0.021484375,complete,
+MVSR4x,P2b,SeedVR2,lpips_vgg,3,7,0,10,10,0.34375,complete,
+MVSR4x,P2b,SeedVR2,dists,1,9,0,10,10,0.021484375,complete,
+MVSR4x,P2b,SeedVR2,tlpips,7,3,0,10,10,0.34375,complete,
+MVSR4x,P2b,SeedVR2,musiq,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,SeedVR2,clipiqa,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,SeedVR2,dover,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,STAR,psnr_y,9,1,0,10,10,0.021484375,complete,
+MVSR4x,P2b,STAR,ssim_y,9,1,0,10,10,0.021484375,complete,
+MVSR4x,P2b,STAR,lpips,8,2,0,10,10,0.109375,complete,
+MVSR4x,P2b,STAR,lpips_vgg,8,2,0,10,10,0.109375,complete,
+MVSR4x,P2b,STAR,dists,8,2,0,10,10,0.109375,complete,
+MVSR4x,P2b,STAR,tlpips,6,4,0,10,10,0.75390625,complete,
+MVSR4x,P2b,STAR,musiq,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,STAR,clipiqa,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,STAR,dover,0,10,0,10,10,0.001953125,complete,
+MVSR4x,P2b,DGAF,psnr_y,4,6,0,10,10,0.75390625,complete,
+MVSR4x,P2b,DGAF,ssim_y,2,8,0,10,10,0.109375,complete,
+MVSR4x,P2b,DGAF,lpips,9,1,0,10,10,0.021484375,complete,
+MVSR4x,P2b,DGAF,lpips_vgg,4,6,0,10,10,0.75390625,complete,
+MVSR4x,P2b,DGAF,dists,2,8,0,10,10,0.109375,complete,
+MVSR4x,P2b,DGAF,tlpips,7,3,0,10,10,0.34375,complete,
+MVSR4x,P2b,DGAF,musiq,7,3,0,10,10,0.34375,complete,
+MVSR4x,P2b,DGAF,clipiqa,1,9,0,10,10,0.021484375,complete,
+MVSR4x,P2b,DGAF,dover,8,2,0,10,10,0.109375,complete,
+UDM10,P2b,Bicubic,psnr_y,4,6,0,10,10,0.75390625,complete,
+UDM10,P2b,Bicubic,ssim_y,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,Bicubic,lpips,9,1,0,10,10,0.021484375,complete,
+UDM10,P2b,Bicubic,lpips_vgg,1,9,0,10,10,0.021484375,complete,
+UDM10,P2b,Bicubic,dists,6,4,0,10,10,0.75390625,complete,
+UDM10,P2b,Bicubic,tlpips,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,Bicubic,musiq,7,3,0,10,10,0.34375,complete,
+UDM10,P2b,Bicubic,clipiqa,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,Bicubic,dover,9,1,0,10,10,0.021484375,complete,
+UDM10,P2b,IART,psnr_y,6,4,0,10,10,0.75390625,complete,
+UDM10,P2b,IART,ssim_y,1,9,0,10,10,0.021484375,complete,
+UDM10,P2b,IART,lpips,10,0,0,10,10,0.001953125,complete,
+UDM10,P2b,IART,lpips_vgg,1,9,0,10,10,0.021484375,complete,
+UDM10,P2b,IART,dists,2,8,0,10,10,0.109375,complete,
+UDM10,P2b,IART,tlpips,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,IART,musiq,2,8,0,10,10,0.109375,complete,
+UDM10,P2b,IART,clipiqa,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,IART,dover,9,1,0,10,10,0.021484375,complete,
+UDM10,P2b,P1,psnr_y,5,5,0,10,10,1.0,complete,
+UDM10,P2b,P1,ssim_y,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,P1,lpips,10,0,0,10,10,0.001953125,complete,
+UDM10,P2b,P1,lpips_vgg,1,9,0,10,10,0.021484375,complete,
+UDM10,P2b,P1,dists,2,8,0,10,10,0.109375,complete,
+UDM10,P2b,P1,tlpips,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,P1,musiq,3,7,0,10,10,0.34375,complete,
+UDM10,P2b,P1,clipiqa,2,8,0,10,10,0.109375,complete,
+UDM10,P2b,P1,dover,9,1,0,10,10,0.021484375,complete,
+UDM10,P2b,SeedVR2,psnr_y,3,7,0,10,10,0.34375,complete,
+UDM10,P2b,SeedVR2,ssim_y,1,9,0,10,10,0.021484375,complete,
+UDM10,P2b,SeedVR2,lpips,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,SeedVR2,lpips_vgg,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,SeedVR2,dists,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,SeedVR2,tlpips,3,7,0,10,10,0.34375,complete,
+UDM10,P2b,SeedVR2,musiq,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,SeedVR2,clipiqa,1,9,0,10,10,0.021484375,complete,
+UDM10,P2b,SeedVR2,dover,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,STAR,psnr_y,5,5,0,10,10,1.0,complete,
+UDM10,P2b,STAR,ssim_y,2,8,0,10,10,0.109375,complete,
+UDM10,P2b,STAR,lpips,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,STAR,lpips_vgg,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,STAR,dists,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,STAR,tlpips,1,9,0,10,10,0.021484375,complete,
+UDM10,P2b,STAR,musiq,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,STAR,clipiqa,1,9,0,10,10,0.021484375,complete,
+UDM10,P2b,STAR,dover,0,10,0,10,10,0.001953125,complete,
+UDM10,P2b,DGAF,psnr_y,4,6,0,10,10,0.75390625,complete,
+UDM10,P2b,DGAF,ssim_y,4,6,0,10,10,0.75390625,complete,
+UDM10,P2b,DGAF,lpips,8,2,0,10,10,0.109375,complete,
+UDM10,P2b,DGAF,lpips_vgg,4,6,0,10,10,0.75390625,complete,
+UDM10,P2b,DGAF,dists,5,5,0,10,10,1.0,complete,
+UDM10,P2b,DGAF,tlpips,7,3,0,10,10,0.34375,complete,
+UDM10,P2b,DGAF,musiq,4,6,0,10,10,0.75390625,complete,
+UDM10,P2b,DGAF,clipiqa,4,6,0,10,10,0.75390625,complete,
+UDM10,P2b,DGAF,dover,6,4,0,10,10,0.75390625,complete,
+SPMCS,P2b,Bicubic,psnr_y,3,7,0,10,10,0.34375,complete,
+SPMCS,P2b,Bicubic,ssim_y,2,8,0,10,10,0.109375,complete,
+SPMCS,P2b,Bicubic,lpips,10,0,0,10,10,0.001953125,complete,
+SPMCS,P2b,Bicubic,lpips_vgg,8,2,0,10,10,0.109375,complete,
+SPMCS,P2b,Bicubic,dists,8,2,0,10,10,0.109375,complete,
+SPMCS,P2b,Bicubic,tlpips,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,Bicubic,musiq,9,1,0,10,10,0.021484375,complete,
+SPMCS,P2b,Bicubic,clipiqa,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,Bicubic,dover,5,5,0,10,10,1.0,complete,
+SPMCS,P2b,IART,psnr_y,6,4,0,10,10,0.75390625,complete,
+SPMCS,P2b,IART,ssim_y,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,IART,lpips,10,0,0,10,10,0.001953125,complete,
+SPMCS,P2b,IART,lpips_vgg,6,4,0,10,10,0.75390625,complete,
+SPMCS,P2b,IART,dists,5,5,0,10,10,1.0,complete,
+SPMCS,P2b,IART,tlpips,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,IART,musiq,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,IART,clipiqa,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,IART,dover,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,P1,psnr_y,5,5,0,10,10,1.0,complete,
+SPMCS,P2b,P1,ssim_y,2,8,0,10,10,0.109375,complete,
+SPMCS,P2b,P1,lpips,10,0,0,10,10,0.001953125,complete,
+SPMCS,P2b,P1,lpips_vgg,5,5,0,10,10,1.0,complete,
+SPMCS,P2b,P1,dists,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,P1,tlpips,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,P1,musiq,5,5,0,10,10,1.0,complete,
+SPMCS,P2b,P1,clipiqa,1,9,0,10,10,0.021484375,complete,
+SPMCS,P2b,P1,dover,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,SeedVR2,psnr_y,6,4,0,10,10,0.75390625,complete,
+SPMCS,P2b,SeedVR2,ssim_y,3,7,0,10,10,0.34375,complete,
+SPMCS,P2b,SeedVR2,lpips,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,SeedVR2,lpips_vgg,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,SeedVR2,dists,1,9,0,10,10,0.021484375,complete,
+SPMCS,P2b,SeedVR2,tlpips,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,SeedVR2,musiq,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,SeedVR2,clipiqa,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,SeedVR2,dover,0,10,0,10,10,0.001953125,complete,
+SPMCS,P2b,STAR,psnr_y,8,2,0,10,10,0.109375,complete,
+SPMCS,P2b,STAR,ssim_y,5,5,0,10,10,1.0,complete,
+SPMCS,P2b,STAR,lpips,6,4,0,10,10,0.75390625,complete,
+SPMCS,P2b,STAR,lpips_vgg,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,STAR,dists,3,7,0,10,10,0.34375,complete,
+SPMCS,P2b,STAR,tlpips,1,9,0,10,10,0.021484375,complete,
+SPMCS,P2b,STAR,musiq,3,7,0,10,10,0.34375,complete,
+SPMCS,P2b,STAR,clipiqa,2,8,0,10,10,0.109375,complete,
+SPMCS,P2b,STAR,dover,2,8,0,10,10,0.109375,complete,
+SPMCS,P2b,DGAF,psnr_y,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,DGAF,ssim_y,2,8,0,10,10,0.109375,complete,
+SPMCS,P2b,DGAF,lpips,9,1,0,10,10,0.021484375,complete,
+SPMCS,P2b,DGAF,lpips_vgg,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,DGAF,dists,4,6,0,10,10,0.75390625,complete,
+SPMCS,P2b,DGAF,tlpips,3,7,0,10,10,0.34375,complete,
+SPMCS,P2b,DGAF,musiq,6,4,0,10,10,0.75390625,complete,
+SPMCS,P2b,DGAF,clipiqa,3,7,0,10,10,0.34375,complete,
+SPMCS,P2b,DGAF,dover,4,6,0,10,10,0.75390625,complete,
+REDS30,P2b,Bicubic,psnr_y,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,Bicubic,ssim_y,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,Bicubic,lpips,10,0,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,Bicubic,lpips_vgg,6,4,0,10,10,0.75390625,complete,IART/P2b 训练内容重叠
+REDS30,P2b,Bicubic,dists,7,3,0,10,10,0.34375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,Bicubic,tlpips,3,7,0,10,10,0.34375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,Bicubic,musiq,3,7,0,10,10,0.34375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,Bicubic,clipiqa,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,Bicubic,dover,6,4,0,10,10,0.75390625,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,psnr_y,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,ssim_y,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,lpips,10,0,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,lpips_vgg,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,dists,4,6,0,10,10,0.75390625,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,tlpips,3,7,0,10,10,0.34375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,musiq,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,clipiqa,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,IART,dover,6,4,0,10,10,0.75390625,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,psnr_y,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,ssim_y,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,lpips,10,0,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,lpips_vgg,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,dists,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,tlpips,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,musiq,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,clipiqa,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,P1,dover,5,5,0,10,10,1.0,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,psnr_y,9,1,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,ssim_y,6,4,0,10,10,0.75390625,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,lpips,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,lpips_vgg,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,dists,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,tlpips,7,3,0,10,10,0.34375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,musiq,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,clipiqa,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,SeedVR2,dover,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,psnr_y,8,2,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,ssim_y,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,lpips,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,lpips_vgg,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,dists,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,tlpips,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,musiq,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,clipiqa,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,STAR,dover,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,psnr_y,4,6,0,10,10,0.75390625,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,ssim_y,4,6,0,10,10,0.75390625,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,lpips,8,2,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,lpips_vgg,1,9,0,10,10,0.021484375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,dists,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,tlpips,7,3,0,10,10,0.34375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,musiq,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,clipiqa,2,8,0,10,10,0.109375,complete,IART/P2b 训练内容重叠
+REDS30,P2b,DGAF,dover,0,10,0,10,10,0.001953125,complete,IART/P2b 训练内容重叠

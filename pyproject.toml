@@ -1,0 +1,17 @@
+[project]
+name = "aiaa3201-video-sr"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy==1.26.4", "Pillow==11.1.0", "opencv-python-headless==4.10.0.84", "scipy==1.15.3"]
+
+[project.optional-dependencies]
+models = ["torch==2.6.0", "torchvision==0.21.0"]
+metrics = ["torch==2.6.0", "torchvision==0.21.0", "lpips==0.1.4", "pytorch-fid==0.3.0", "DISTS-pytorch==0.1"]
+iart = ["torch==2.6.0", "torchvision==0.21.0", "timm==0.9.16", "einops==0.8.1", "pyyaml==6.0.2"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["vsrkit*"]
