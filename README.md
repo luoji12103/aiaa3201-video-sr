@@ -5,7 +5,7 @@ Authors: Tailiang LIU and Yingshi BAI.
 
 The report asks one question for Part 3 (Direction C): when a fidelity video SR branch $F$ is fused with a one-step generative branch $G$, does the fusion know where $G$ is right? Our answer is no. A small learned fusion gives a better perception–distortion trade-off, but neither it nor the uncertainty-guided fusion $H^*$ locates the regions where $G$ is more accurate.
 
-This repository has the method code for Parts 1–3, the frozen fusion checkpoints, and the result tables behind every number in the report. It does not contain datasets, third-party checkpoints or full model outputs; the only video is the short side-by-side preview described under Processed videos.
+This repository has the method code for Parts 1–3, the frozen fusion checkpoints, and the result tables behind every number in the report, including its appendix. It does not contain datasets, third-party checkpoints or full model outputs; the only video is the short side-by-side preview described under Processed videos.
 
 ## Final Part 3 pipeline
 
@@ -94,13 +94,13 @@ The other weights are kept for the report's comparisons:
 
 ## Results
 
-`results/INDEX.md` lists each table and where it appears in the report. Some baselines were run on a second GPU machine with the same scoring code; where both machines ran a method, REDS4 PSNR agrees within 0.0003 dB. File-path and provenance columns were removed from the copies here.
+`results/INDEX.md` lists each table and where it appears in the report. Some baselines were run on a second GPU machine with the same scoring code; where both machines ran a method, REDS4 PSNR agrees within 0.0003 dB. Re-running IART, $G$, P1 and P2b for the released videos reproduced their REDS4 and Vimeo-mini PSNR within 0.006 dB (`results/rerun_check.csv`). File-path and provenance columns were removed from the copies here.
 
 ## Reproducibility limits
 
 - P1 and P2b depend on $G$'s exact frames. With the PyTorch VOSR path, expect close but not identical numbers. The P1 scale was matched to our $G$ build, so a different $G$ needs its own match on REDS validation clips; do not copy 0.3496.
 - The fusion family was evaluated on REDS4 seven times during development, so REDS4 is not an untouched test set. Vimeo-mini and the real-degradation sets were not used to choose weights or scales.
-- Published baselines (DGAF-VSR, STAR, SeedVR2, FlashVSR+, Stream-DiffVSR, RealViformer, RelayVSR) were run from their official releases, except two SeedVR2 runs that used a community implementation (see `THIRD_PARTY.md`). No code from them is included.
+- Published baselines (DGAF-VSR, STAR, SeedVR2, FlashVSR+, Stream-DiffVSR, RealViformer, RelayVSR) were run from their official releases, except SeedVR2-7B on REDS4 and all SeedVR2 runs on real data, which used a community implementation (see `THIRD_PARTY.md`). No code from them is included.
 
 ## Verification of this tree
 
@@ -111,6 +111,8 @@ See `CHECKS.md` for the checks actually run on this tree before release.
 [`media/wild0792_sbs_bicubic_iart_p2b_g.mp4`](media/wild0792_sbs_bicubic_iart_p2b_g.mp4) shows our wild low-light clip (report Sec. 4.6) side by side: Bicubic top left, IART top right, P2b bottom left and $G$ bottom right. Each quarter is the same 960×540 crop of the ×4 output (3840×2160), shown at native resolution, 12 s at 29.97 fps. The video is H.264 (CRF 20), so fine detail and noise are slightly smoothed by compression; the metrics in the report were computed on the lossless PNG outputs.
 
 The clip was filmed by us in a public street; people passing by and shop signs appear in it.
+
+The full set of processed videos for the mandatory datasets (REDS4, Vimeo-mini and the wild clip) is part of our course submission, not of this repository. Our three phone clips (report Table 6) are not released; only their metrics are in `results/phone_clips_nr.csv`.
 
 ## Use of AI assistants
 

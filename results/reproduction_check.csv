@@ -1,0 +1,7 @@
+model_benchmark,metric,ours_method,ours_dataset,ours,published,run_scope
+BasicVSR++ / REDS4,"PSNR-RGB, no crop",basicvsrpp-reds,REDS4-BI4,32.386,32.39,server run
+BasicVSR / REDS4,"PSNR-RGB, no crop",basicvsr-reds,REDS4-BI4,31.417,31.42,server run
+EDVR-L / EDVR-M / REDS4,"PSNR-RGB, no crop","edvr-l,edvr-m",REDS4-BI4,31.046 / 30.419,31.05 / 30.42,server run
+BasicVSR++ / Vid4-BD,PSNR-Y,basicvsrpp-vimeo-bd,Vid4-BD4,29.040,29.04,server run
+BasicVSR++ / Vid4-BI,PSNR-Y,basicvsrpp-vimeo-bi,Vid4-BI4,27.788,27.79,server run
+TecoGAN / Vid4,PSNR / LPIPS / tLP$\times$100,tecogan,Vid4-TG4,25.60 / 0.167 / 0.66,25.57 / 0.162 / 0.67,server run
